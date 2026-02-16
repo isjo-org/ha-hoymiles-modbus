@@ -1,0 +1,20 @@
+stages:
+  - lint
+
+validate-structure:
+  stage: lint
+  image: python:3.12
+  script:
+    - python scripts/validate_structure.py
+    - python -m compileall custom_components/hot_hoymiles_modbus
+
+hassfest:
+  stage: lint
+  image: docker:27
+  services:
+    - docker:27-dind
+  variables:
+    DOCKER_HOST: tcp://docker:2375
+    DOCKER_TLS_CERTDIR: ""
+  script:
+    - docker run --rm -v "$CI_PROJECT_DIR:/github/workspace" ghcr.io/home-assistant/hassfest

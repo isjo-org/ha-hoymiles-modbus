@@ -1,0 +1,63 @@
+{
+  "title": "Hot Hoymiles Modbus",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connection type",
+        "description": "Choose how Home Assistant connects to your device.",
+        "data": {
+          "connection_type": "Connection type"
+        }
+      },
+      "tcp": {
+        "title": "TCP settings",
+        "data": {
+          "name": "Name",
+          "host": "Host",
+          "port": "Port",
+          "unit_id": "Unit ID",
+          "scan_interval": "Polling interval (seconds)",
+          "timeout": "Timeout (seconds)",
+          "address_offset": "Address offset (0 or 1)",
+          "model": "Model",
+          "word_order": "Word order",
+          "byte_order": "Byte order"
+        }
+      },
+      "serial": {
+        "title": "Serial settings",
+        "data": {
+          "name": "Name",
+          "serial_port": "Serial port",
+          "baudrate": "Baudrate",
+          "parity": "Parity",
+          "stopbits": "Stopbits",
+          "bytesize": "Bytesize",
+          "unit_id": "Unit ID",
+          "scan_interval": "Polling interval (seconds)",
+          "timeout": "Timeout (seconds)",
+          "address_offset": "Address offset (0 or 1)",
+          "model": "Model",
+          "word_order": "Word order",
+          "byte_order": "Byte order"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options",
+        "data": {
+          "unit_id": "Unit ID",
+          "scan_interval": "Polling interval (seconds)",
+          "timeout": "Timeout (seconds)",
+          "address_offset": "Address offset (0 or 1)",
+          "model": "Model",
+          "word_order": "Word order",
+          "byte_order": "Byte order"
+        }
+      }
+    }
+  }
+}

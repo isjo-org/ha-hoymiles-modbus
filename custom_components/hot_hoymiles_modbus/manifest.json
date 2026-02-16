@@ -1,0 +1,12 @@
+{
+  "domain": "hot_hoymiles_modbus",
+  "name": "Hot Hoymiles Modbus",
+  "documentation": "https://git.hotsystems.at/thomas/hot-hoymiles-modbus",
+  "issue_tracker": "https://git.hotsystems.at/thomas/hot-hoymiles-modbus/issues",
+  "codeowners": ["@thomas"],
+  "integration_type": "hub",
+  "version": "0.1.0",
+  "config_flow": true,
+  "iot_class": "local_polling",
+  "requirements": ["pymodbus>=3.3.0"]
+}

@@ -1,0 +1,43 @@
+DOMAIN = "hot_hoymiles_modbus"
+
+DEFAULT_NAME = "Hot Hoymiles Modbus"
+DEFAULT_PORT = 502
+DEFAULT_SCAN_INTERVAL = 10
+DEFAULT_TIMEOUT = 10
+DEFAULT_UNIT_ID = 1
+DEFAULT_ADDRESS_OFFSET = 0
+DEFAULT_MODEL = "auto"
+DEFAULT_WORD_ORDER = "big"
+DEFAULT_BYTE_ORDER = "big"
+DEFAULT_CONNECTION_TYPE = "tcp"
+DEFAULT_BAUDRATE = 9600
+
+CONF_CONNECTION_TYPE = "connection_type"
+CONF_HOST = "host"
+CONF_PORT = "port"
+CONF_UNIT_ID = "unit_id"
+CONF_SCAN_INTERVAL = "scan_interval"
+CONF_TIMEOUT = "timeout"
+CONF_SERIAL_PORT = "serial_port"
+CONF_BAUDRATE = "baudrate"
+CONF_PARITY = "parity"
+CONF_STOPBITS = "stopbits"
+CONF_BYTESIZE = "bytesize"
+CONF_ADDRESS_OFFSET = "address_offset"
+CONF_MODEL = "model"
+CONF_WORD_ORDER = "word_order"
+CONF_BYTE_ORDER = "byte_order"
+
+CONNECTION_TCP = "tcp"
+CONNECTION_SERIAL = "serial"
+
+MODEL_AUTO = "auto"
+MODEL_G1G2 = "g1g2"
+MODEL_G3 = "g3"
+
+WORD_ORDER_BIG = "big"
+WORD_ORDER_LITTLE = "little"
+BYTE_ORDER_BIG = "big"
+BYTE_ORDER_LITTLE = "little"
+
+READ_CHUNK_SIZE = 120
